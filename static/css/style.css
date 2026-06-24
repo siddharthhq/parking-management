@@ -1,0 +1,457 @@
+/* ============================================================
+   PARKING MANAGEMENT SYSTEM - Main Stylesheet
+   Simple, clean dark theme
+   ============================================================ */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f1117;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+/* ============================================================
+   HEADER (used on login page)
+   ============================================================ */
+.header {
+    text-align: center;
+    padding: 40px 20px 10px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #4ade80;   /* green */
+    letter-spacing: 2px;
+}
+
+.tagline {
+    color: #888;
+    margin-top: 5px;
+    font-size: 0.95rem;
+}
+
+/* ============================================================
+   NAVBAR (used on dashboard and admin pages)
+   ============================================================ */
+.navbar {
+    background: #1a1d27;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #4ade80;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #aaa;
+}
+
+/* ============================================================
+   LOGIN PAGE - CARD
+   ============================================================ */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.card {
+    background: #1a1d27;
+    border-radius: 16px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #2a2d3a;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+.card h2 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    color: #4ade80;
+    margin: 20px 0 10px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+/* ============================================================
+   TAB BUTTONS (User / Admin switch)
+   ============================================================ */
+.tab-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #2a2d3a;
+    background: transparent;
+    color: #aaa;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.tab-btn.active {
+    background: #4ade80;
+    color: #0f1117;
+    border-color: #4ade80;
+    font-weight: 600;
+}
+
+.tab-btn:hover {
+    border-color: #4ade80;
+}
+
+/* ============================================================
+   FORM ELEMENTS
+   ============================================================ */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    color: #aaa;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    background: #0f1117;
+    border: 1px solid #2a2d3a;
+    border-radius: 8px;
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4ade80;
+}
+
+/* Row layout for multiple form inputs side by side */
+.form-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 150px;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+/* Main green button */
+.btn-primary {
+    width: 100%;
+    padding: 13px;
+    background: #4ade80;
+    color: #0f1117;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background: #22c55e;
+    transform: translateY(-1px);
+}
+
+/* Outline button */
+.btn-secondary {
+    width: 100%;
+    padding: 11px;
+    background: transparent;
+    color: #4ade80;
+    border: 2px solid #4ade80;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+}
+
+.btn-secondary:hover {
+    background: #4ade80;
+    color: #0f1117;
+}
+
+/* Small link-style button */
+.btn-link {
+    background: none;
+    border: none;
+    color: #4ade80;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    text-decoration: underline;
+}
+
+/* Logout button in navbar */
+.btn-logout {
+    padding: 8px 18px;
+    background: transparent;
+    color: #ff6b6b;
+    border: 1px solid #ff6b6b;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.btn-logout:hover {
+    background: #ff6b6b;
+    color: #fff;
+}
+
+/* ============================================================
+   DIVIDER LINE
+   ============================================================ */
+.divider {
+    text-align: center;
+    color: #555;
+    font-size: 0.85rem;
+    margin: 20px 0 10px;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 30%;
+    height: 1px;
+    background: #2a2d3a;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+/* ============================================================
+   MESSAGE TEXT (success / error)
+   ============================================================ */
+.message {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    display: none;   /* hidden by default, shown by JS */
+}
+
+.message.success {
+    background: rgba(74, 222, 128, 0.15);
+    color: #4ade80;
+    border: 1px solid #4ade80;
+    display: block;
+}
+
+.message.error {
+    background: rgba(255, 107, 107, 0.15);
+    color: #ff6b6b;
+    border: 1px solid #ff6b6b;
+    display: block;
+}
+
+/* ============================================================
+   DASHBOARD / ADMIN PAGE LAYOUT
+   ============================================================ */
+.page-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Each section box */
+.section {
+    background: #1a1d27;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #2a2d3a;
+}
+
+.section h2 {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.section p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+/* ============================================================
+   PARKING SLOT GRID
+   ============================================================ */
+.slots-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Single slot card */
+.slot-card {
+    background: #0f1117;
+    border-radius: 10px;
+    padding: 18px 22px;
+    border: 2px solid;
+    text-align: center;
+    min-width: 130px;
+    transition: transform 0.2s;
+}
+
+.slot-card:hover {
+    transform: scale(1.05);
+}
+
+/* Available slot = green border */
+.slot-card.available {
+    border-color: #4ade80;
+}
+
+/* Occupied slot = red border */
+.slot-card.occupied {
+    border-color: #ff6b6b;
+}
+
+.slot-card .slot-number {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.slot-card .slot-status {
+    font-size: 0.75rem;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+.slot-card.available .slot-status {
+    color: #4ade80;
+}
+
+.slot-card.occupied .slot-status {
+    color: #ff6b6b;
+}
+
+.slot-card .slot-info {
+    font-size: 0.75rem;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* ============================================================
+   TABLE STYLES
+   ============================================================ */
+.table-container {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+table th {
+    background: #0f1117;
+    color: #4ade80;
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #2a2d3a;
+}
+
+table td {
+    padding: 11px 14px;
+    color: #ccc;
+    border-bottom: 1px solid #2a2d3a;
+}
+
+table tr:hover td {
+    background: #1f2230;
+}
+
+/* Status badges in tables */
+.badge {
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.badge.active {
+    background: rgba(74, 222, 128, 0.15);
+    color: #4ade80;
+}
+
+.badge.completed {
+    background: rgba(99, 179, 237, 0.15);
+    color: #63b3ed;
+}
+
+/* ============================================================
+   ADD SLOT FORM (admin page)
+   ============================================================ */
+.add-slot-form {
+    background: #0f1117;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #2a2d3a;
+}
+
+.add-slot-form h3 {
+    color: #4ade80;
+    margin-bottom: 15px;
+}

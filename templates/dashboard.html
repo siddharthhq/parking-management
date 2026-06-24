@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkSmart - My Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">🅿️ ParkSmart</div>
+        <div class="nav-right">
+            <span id="welcome-msg">Welcome!</span>
+            <button class="btn-logout" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="page-container">
+
+        <!-- SECTION 1: Available Parking Slots -->
+        <section class="section">
+            <h2>🅿️ Parking Slots</h2>
+            <p>Green = Available &nbsp;|&nbsp; Red = Occupied</p>
+            
+            <div id="slots-grid" class="slots-grid">
+                <!-- Slots will be loaded here by JavaScript -->
+                <p>Loading slots...</p>
+            </div>
+
+            <!-- Book a slot button -->
+            <div style="margin-top: 20px;">
+                <button class="btn-primary" onclick="bookSlot()">Book Next Available Slot</button>
+            </div>
+            <p id="book-message" class="message"></p>
+        </section>
+
+        <!-- SECTION 2: My Bookings -->
+        <section class="section">
+            <h2>📋 My Bookings</h2>
+            <button class="btn-secondary" onclick="loadMyBookings()">Refresh Bookings</button>
+
+            <div id="bookings-list" class="table-container">
+                <p>Click "Refresh Bookings" to load your bookings.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Checkout -->
+        <section class="section">
+            <h2>💳 Checkout</h2>
+            <p>Enter your Booking ID to checkout and pay</p>
+
+            <div class="form-group">
+                <label>Booking ID</label>
+                <input type="number" id="checkout-booking-id" placeholder="e.g. 5">
+            </div>
+            <div class="form-group">
+                <label>Payment Mode</label>
+                <select id="payment-mode">
+                    <option value="cash">Cash</option>
+                    <option value="card">Card</option>
+                    <option value="upi">UPI</option>
+                </select>
+            </div>
+            <button class="btn-primary" onclick="checkout()">Checkout & Pay</button>
+            <p id="checkout-message" class="message"></p>
+        </section>
+
+    </div>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
